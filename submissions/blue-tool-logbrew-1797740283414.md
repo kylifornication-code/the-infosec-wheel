@@ -6,7 +6,7 @@ url: https://logbrew.co
 license: freemium
 certifications: 
 submittedAt: 2026-12-20T04:18:03.414Z
-status: pending
+status: approved
 ---
 
 LogBrew is an EU-hosted observability and product analytics platform for developers and any AI coding agent (Claude Code, Codex, Cursor, Windsurf, Gemini CLI, OpenCode). It unifies error tracking, logs, distributed traces, app metrics, release health, and product analytics with hosted MCP at https://logbrew.co/mcp (Apache-2.0 source), MIT CLI, SDKs, Agent Skills, and OpenTelemetry OTLP/HTTP.
